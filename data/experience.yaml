@@ -13,10 +13,9 @@
 - role: "Research Intern — Multimodal AI for Medical Imaging"
   org: "Siemens Healthineers"
   org_url: "https://www.siemens-healthineers.com/"
-  date: "Jun 2026 – Present"
+  date: "Jun 2026 – Nov 2026"
   location: "Princeton, NJ"
-  current: true
-  description: "Developed fully differentiable 3D ICE simulation and AI-based cardiac segmentation using physics-based modeling, synthetic data, nnU-Net, and SAM-Med3D."
+  description: "Developed a GPU-accelerated, fully differentiable 3D ICE simulator and AI-based cardiac segmentation using physics-based modeling, CT-to-ultrasound synthetic data, nnU-Net, and pose- and time-aware SAM-based model."
 
 - role: "Ultrasound Engineer Intern"
   org: "United Imaging Healthcare"
