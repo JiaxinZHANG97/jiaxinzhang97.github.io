@@ -16,7 +16,9 @@ journal:
     authors: "<strong>J Zhang</strong>, J Zhang, MAL Bell"
     venue: "Photoacoustics"
     year: "2026"
-    badges: ["Accepted"]
+    badges: ["In Press"]
+    links:
+      - { name: "Paper", url: "https://www.sciencedirect.com/science/article/pii/S2213597926001163" }
 
   - title: "In vivo photoacoustic imaging of swine ureters injected with methylene blue"
     authors: "J Arroyo, <strong>J Zhang</strong>, J Zhang, N Venkatayogi, M Kakkar, A Maxwell, et al."

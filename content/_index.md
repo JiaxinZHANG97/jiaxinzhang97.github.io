@@ -17,7 +17,7 @@
 
 | Date | Update |
 |------|--------|
-| Nov 14, 2026 | 🎉 Our paper "<u>Augmented Reality-Assisted Flexible Transducer Shape Fitting for Photoacoustic Imaging</u>" was accepted to **Photoacoustics**. |
+| Nov 14, 2026 | 🎉 Our paper "[<u>Augmented Reality-Assisted Flexible Transducer Shape Fitting for Photoacoustic Imaging</u>](https://www.sciencedirect.com/science/article/pii/S2213597926001163)" was accepted to **Photoacoustics**. |
 | Jun 01, 2026 | <img src="/images/siemens_logo.png" height="16" alt="Siemens"> I started a research internship at [**Siemens Healthineers**](https://www.siemens-healthineers.com/) (Princeton, NJ), working on physics-guided multimodal AI for 3D ICE (intracardiac echocardiography) imaging. |
 | Feb 01, 2026 | <img src="/images/UIH_logo.png" height="16" alt="UIH"> I began an Ultrasound Engineer internship at [**United Imaging Healthcare**](https://www.united-imaging.com/) (Bellevue, WA), developing a cardiac ultrasound image dehazing pipeline. |
 | Nov 08, 2025 | 🎉 Our paper "[<u>Spatial Coherence-Based Sound Speed Estimation in Plane Wave Ultrasound Imaging</u>](https://ieeexplore.ieee.org/document/11250733)" was accepted to **IEEE Transactions on Ultrasonics**. |
