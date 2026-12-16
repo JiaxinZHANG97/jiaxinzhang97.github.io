@@ -1,5 +1,5 @@
 baseURL: "https://jiaxinzhang97.github.io/"
-title: "Jiaxin Zhang"
+title: "Jiaxin Zhang | Computational Imaging & Ultrasound & Medical AI | Johns Hopkins"
 theme: PaperMod
 
 languageCode: "en-us"
@@ -18,6 +18,9 @@ minify:
 
 params:
   env: production # enables Google Analytics/OpenGraph/Twitter cards etc. when deployed
+  # Site name in the top-left of the navigation bar (keeps the header short)
+  label:
+    text: "Jiaxin Zhang"
   description: "Jiaxin Zhang — Ph.D. Candidate in Electrical & Computer Engineering at Johns Hopkins University. Medical ultrasound, imaging AI, and image reconstruction."
   author: "Jiaxin Zhang"
   # keywords used for SEO
