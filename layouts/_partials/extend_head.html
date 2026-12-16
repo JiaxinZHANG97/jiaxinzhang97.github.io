@@ -1,0 +1,38 @@
+{{- /* Custom <head> content. PaperMod loads this partial on every page. */ -}}
+{{ if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://jiaxinzhang97.github.io/#person",
+    "name": "Jiaxin Zhang",
+    "url": "https://jiaxinzhang97.github.io/",
+    "image": "https://jiaxinzhang97.github.io/images/cover.png",
+    "jobTitle": "Ph.D. Candidate in Electrical and Computer Engineering",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Johns Hopkins University",
+      "url": "https://www.jhu.edu/"
+    },
+    "knowsAbout": [
+      "Computational Imaging",
+      "Medical Ultrasound",
+      "Photoacoustic Imaging",
+      "Medical Imaging AI",
+      "Signal Processing",
+      "Image Reconstruction",
+      "Deep Learning",
+      "Ultrasound Physics",
+      "Sensing",
+      "Algorithm Development"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/jiaxin-zhang-015866175/",
+      "https://scholar.google.com/citations?user=QEuGxdMAAAAJ"
+    ]
+  }
+}
+</script>
+{{ end }}
